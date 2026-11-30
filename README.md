@@ -1,5 +1,10 @@
 Baku Home Value 🏠
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://baku-house-price-hgpycrjbtvaejp3jzurtwa.streamlit.app/)
+
+🌐 **Live demo:** https://baku-house-price-hgpycrjbtvaejp3jzurtwa.streamlit.app/
+
+
 A machine learning project that estimates the market price of apartments and houses in Baku, Azerbaijan. It includes a trained model and an interactive Streamlit web app with a district map, available in Azerbaijani and Russian.
 
 
@@ -37,7 +42,8 @@ Baku-House-Price/
 ├── data/                      # Dataset
 ├── scripts/                   # Helper scripts
 ├── app.py                     # Streamlit web app
-├── project.py                 # Main project / model pipeline
+├── project.py                 # Entry point for Streamlit Cloud (runs app.py)
+├── train_model.py             # Model training pipeline
 ├── baku_price_model.joblib    # Trained model
 ├── model_evaluation.json      # Evaluation metrics
 ├── model_metadata.json        # Features, districts, locations, area limits
@@ -69,7 +75,6 @@ Future Improvements
 Try gradient boosting models (XGBoost, LightGBM) and compare results
 Add more features, such as distance to metro and building age
 Keep the dataset up to date with fresh listings
-Deploy the app online
 Author
 
 Kenan Nuraliyev, Computer Engineering student at ADNSU, interested in Machine Learning, AI and Data Analysis.
